@@ -1,0 +1,15 @@
+# Sanitized dataset configuration for grapevine fungal disease detection
+# Download the raw images/labels locally or via Roboflow into `data/raw/fungal_detection/`.
+
+path: data/raw/fungal_detection
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names:
+  0: Folha
+  1: Fungo
+
+# Source metadata (exported via Roboflow, MIT License)
+# Original splits: train=2148, valid=204, test=103 (2455 total, 300x300 stretched + 3x offline aug)

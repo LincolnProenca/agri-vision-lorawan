@@ -1,0 +1,22 @@
+# Tracking & counting ROI configuration for YOLOv12 + ByteTrack pipeline
+# Reference resolution matches the 4K GoPro vineyard capture footage (3840x2160).
+# Vertices are automatically rescaled by `src/vision/track_and_count.py` when run
+# on videos with different resolutions.
+
+reference_resolution:
+  width: 3840
+  height: 2160
+
+# Upper canopy counting band (avoids distant background vines in lower half)
+polygon:
+  - [0, 0]
+  - [3840, 0]
+  - [3840, 900]
+  - [0, 900]
+
+confidence: 0.25
+iou: 0.70
+
+# Class IDs to track (0 = cacho / grape bunch)
+class_ids:
+  - 0
